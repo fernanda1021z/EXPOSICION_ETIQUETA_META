@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Guía completa y dinámica sobre etiquetas meta en HTML">
+    <title>Etiquetas Meta</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>📋 Etiquetas Meta</h1>
+            <p class="subtitle">Todo sobre las etiquetas meta en HTML</p>
+        </div>
+    </header>
+    <div class="container">
+        <div class="nav">
+            <button class="tab active" onclick="showTab(0)">Introducción</button>
+            <button class="tab" onclick="showTab(1)">Esenciales</button>
+            <button class="tab" onclick="showTab(2)">SEO & Social</button>
+            <button class="tab" onclick="showTab(3)">Interactivo</button>
+        </div>
+
+        <!-- Tab 1: Introducción -->
+        <div id="tab0" class="tab-content">
+            <div class="card">
+                <!-- Imagen agregada -->
+                <img src="img/meta-tags.png" alt="Qué son las etiquetas meta" class="section-image">
+
+                <h2>¿Qué son las etiquetas Meta?</h2>
+                <p>Las etiquetas <code>&lt;meta&gt;</code> proporcionan metadatos sobre tu página. No se ven en el contenido visible, pero son esenciales para navegadores, motores de búsqueda y redes sociales.</p>
+                <p>Se deben colocar dentro de la sección <code>&lt;head&gt;</code> del documento HTML.</p>
+                
+                <h3>¿Para qué sirven?</h3>
+                <ul>
+                    <li>Mejorar el posicionamiento en buscadores (SEO)</li>
+                    <li>Controlar cómo se muestra la página al compartir en redes sociales</li>
+                    <li>Optimizar la experiencia en dispositivos móviles</li>
+                    <li>Indicar el idioma, autor, fecha de actualización, etc.</li>
+                    <li>Controlar el comportamiento de los robots de Google y otros buscadores</li>
+                </ul>
+
+                <h3>Características importantes:</h3>
+                <p>Las etiquetas meta son <strong>etiquetas vacías</strong> (no necesitan etiqueta de cierre) y generalmente usan los atributos <code>name</code> + <code>content</code> o <code>property</code> + <code>content</code>.</p>
+                
+                <p><strong>Ejemplo básico:</strong></p>
+                <div class="example-code">
+                    &lt;meta name="nombre" content="valor"&gt;
+                    <button class="copy-btn" onclick="copyCode(this)">Copiar</button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tab 2: Esenciales -->
+        <div id="tab1" class="tab-content" style="display:none;">
+            <h2>Etiquetas Meta Esenciales</h2>
+            <div class="meta-grid">
+                <div class="card">
+                    <!-- Imagen agregada -->
+                    <img src="img/importantes.webp" alt="Meta tags esenciales" class="section-image">
+                    <h3>Charset</h3>
+                    <div class="example-code">
+                        &lt;meta charset="UTF-8"&gt;
+                        <button class="copy-btn" onclick="copyCode(this)">Copiar</button>
+                    </div>
+                    <p>Define la codificación de caracteres. Es obligatoria.</p>
+                </div>
+                <div class="card">
+                    <img src="img/responsive.png" alt="Viewport responsive" class="section-image">
+                    <h3>Viewport (Responsive)</h3>
+                    <div class="example-code">
+                        &lt;meta name="viewport" content="width=device-width, initial-scale=1.0"&gt;
+                        <button class="copy-btn" onclick="copyCode(this)">Copiar</button>
+                    </div>
+                    <p>Controla el comportamiento en dispositivos móviles.</p>
+                </div>
+                <div class="card">
+                    <img src="img/description.png" alt="Meta description" class="section-image">
+                    <h3>Description</h3>
+                    <div class="example-code">
+                        &lt;meta name="description" content="Descripción atractiva de tu página (máx. 150-160 caracteres)"&gt;
+                        <button class="copy-btn" onclick="copyCode(this)">Copiar</button>
+                    </div>
+                    <p>Importante para resultados de búsqueda (SEO).</p>
+                </div>
+                <!-- Las demás tarjetas se mantienen igual -->
+                <div class="card">
+                    <h3>Keywords</h3>
+                    <div class="example-code">
+                        &lt;meta name="keywords" content="html, meta tags, seo, desarrollo web"&gt;
+                        <button class="copy-btn" onclick="copyCode(this)">Copiar</button>
+                    </div>
+                    <p>Palabras clave relacionadas con el contenido (menos importante hoy en día).</p>
+                </div>
+                <div class="card">
+                    <h3>Author</h3>
+                    <div class="example-code">
+                        &lt;meta name="author" content="Tu Nombre"&gt;
+                        <button class="copy-btn" onclick="copyCode(this)">Copiar</button>
+                    </div>
+                    <p>Indica el autor de la página.</p>
+                </div>
+                <div class="card">
+                    <h3>Robots</h3>
+                    <div class="example-code">
+                        &lt;meta name="robots" content="index, follow"&gt;
+                        <button class="copy-btn" onclick="copyCode(this)">Copiar</button>
+                    </div>
+                    <p>Controla cómo los robots de los buscadores deben tratar la página.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tab 3: SEO y Social -->
+        <div id="tab2" class="tab-content" style="display:none;">
+            <h2>SEO y Redes Sociales</h2>
+            <div class="card">
+                <!-- Imagen agregada -->
+                <img src="img/og.png" alt="Open Graph Facebook" class="section-image">
+                <h3>Open Graph (Facebook, WhatsApp, LinkedIn)</h3>
+                <div class="example-code">
+                    &lt;meta property="og:title" content="Título de la página"&gt;<br>
+                    &lt;meta property="og:description" content="Descripción atractiva"&gt;<br>
+                    &lt;meta property="og:image" content="https://ejemplo.com/imagen.jpg"&gt;<br>
+                    &lt;meta property="og:url" content="https://tupagina.com"&gt;<br>
+                    &lt;meta property="og:type" content="website"&gt;
+                    <button class="copy-btn" onclick="copyCode(this)">Copiar</button>
+                </div>
+            </div>
+            <div class="card">
+                <img src="img/cartas.png" alt="Twitter Cards" class="section-image">
+                <h3>Twitter Cards</h3>
+                <div class="example-code">
+                    &lt;meta name="twitter:card" content="summary_large_image"&gt;<br>
+                    &lt;meta name="twitter:title" content="Título"&gt;<br>
+                    &lt;meta name="twitter:description" content="Descripción"&gt;<br>
+                    &lt;meta name="twitter:image" content="https://ejemplo.com/imagen.jpg"&gt;
+                </div>
+            </div>
+            <div class="card">
+                <h3>Canonical URL</h3>
+                <div class="example-code">
+                    &lt;link rel="canonical" href="https://tupagina.com/pagina-original"&gt;
+                </div>
+                <p>Evita contenido duplicado indicando la URL original.</p>
+            </div>
+            <div class="card">
+                <h3>Theme Color (Mobile)</h3>
+                <div class="example-code">
+                    &lt;meta name="theme-color" content="#2563eb"&gt;
+                </div>
+                <p>Define el color de la barra superior en móviles (Chrome, Android).</p>
+            </div>
+        </div>
+
+        <!-- Tab 4: Interactivo -->
+        <div id="tab3" class="tab-content interactive" style="display:none;">
+            <h2>Demo Interactiva</h2>
+            <div class="card">
+                <!-- Imagen agregada -->
+                <img src="img/generador.jpg" alt="Demo interactiva meta tags" class="section-image">
+                <h3>Genera tus Meta Tags</h3>
+               
+                <label>Título:</label>
+                <input type="text" id="titleInput" value="Mi Sitio Web Increíble" class="input">
+                <label>Descripción:</label>
+                <textarea id="descInput" class="textarea">Aprende todo sobre etiquetas meta con esta guía interactiva.</textarea>
+                <button onclick="updatePreview()" class="btn-primary">Actualizar Vista Previa</button>
+                <div class="preview" id="preview">
+                    <strong>Meta Tags generadas:</strong><br><br>
+                    &lt;title&gt;<span id="previewTitle">Mi Sitio Web Increíble</span>&lt;/title&gt;<br>
+                    &lt;meta name="description" content="<span id="previewDesc">Aprende todo sobre etiquetas meta con esta guía interactiva.</span>"&gt;
+                </div>
+            </div>
+        </div>
+    </div>
+    <footer>
+        <p></p>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>

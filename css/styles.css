@@ -1,0 +1,164 @@
+:root {
+    --primary: #2563eb;
+    --dark: #1e2937;
+    --light: #f8fafc;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', system-ui, sans-serif;
+    line-height: 1.6;
+    background: linear-gradient(135deg, #f1f5f9 0%, #e0e7ff 100%);
+    color: #333;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 1rem;
+}
+
+/* ==================== HEADER ==================== */
+header {
+    background: var(--dark);
+    color: white;
+    padding: 3rem 0;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+}
+
+h1 {
+    font-size: 2.8rem;
+    margin-bottom: 0.5rem;
+}
+
+.subtitle {
+    font-size: 1.3rem;
+    opacity: 0.9;
+}
+
+/* ==================== NAVEGACIÓN ==================== */
+.nav {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    margin: 2.5rem 0;
+    flex-wrap: wrap;
+}
+
+.tab {
+    padding: 14px 24px;
+    background: white;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    white-space: nowrap;
+}
+
+.tab.active {
+    background: var(--primary);
+    color: white;
+    transform: translateY(-4px);
+}
+
+/* ==================== CARDS ==================== */
+.card {
+    background: white;
+    border-radius: 16px;
+    padding: 2rem;
+    margin-bottom: 2rem;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+/* ==================== IMÁGENES ==================== */
+.section-image {
+    width: 100%;
+    height: auto;
+    max-width: 100%;
+    border-radius: 12px;
+    margin-bottom: 1.8rem;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+    border: 1px solid #e2e8f0;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    display: block;
+}
+
+.section-image:hover {
+    transform: scale(1.03);
+    box-shadow: 0 12px 25px rgba(37, 99, 235, 0.15);
+}
+
+/* Imagen grande en Introducción */
+#tab0 .section-image {
+    max-height: 420px;
+}
+
+/* Imágenes en grid */
+.meta-grid .section-image {
+    max-height: 220px;
+    margin-bottom: 1.3rem;
+}
+
+/* ==================== CÓDIGO ==================== */
+.example-code {
+    background: #0f172a;
+    color: #a5b4fc;
+    padding: 1.5rem;
+    border-radius: 12px;
+    font-family: 'Consolas', monospace;
+    position: relative;
+    overflow-x: auto;
+    margin: 1rem 0;
+}
+
+.copy-btn {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    padding: 8px 16px;
+    background: #334155;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 0.9rem;
+}
+
+/* ==================== GRID ==================== */
+.meta-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 1.5rem;
+}
+
+/* ==================== FORMULARIO INTERACTIVO ==================== */
+.input, .textarea {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0 20px 0;
+    border: 2px solid #e2e8f0;
+    border-radius: 8px;
+    font-size: 1rem;
+}
+
+.btn-primary {
+    padding: 14px 32px;
+    background: var(--primary);
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
